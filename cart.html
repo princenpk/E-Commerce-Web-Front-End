@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Keranjang</title>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/cart.css">
+</head>
+<body>
+  <div class="header">
+    <a>
+    <div class="logo"><img src="images/J.png" width="45" height="45"></a>  </div>
+    <input type="text" id="chatbox" placeholder="Temukan Hewan Ternak, dan lainnya ..."  >
+    <button><i class="fas fa-search"></i></button>
+    <button class="profile" onclick="goToProfile()"><i class="fas fa-user"></i></button>
+    <button class="cart" onclick="goToCart()"><i class="fas fa-shopping-cart"></i></button>
+    
+  </div>
+
+  <div class="cart-container">
+    <h1>Keranjang</h1>
+    <div id="cart-items"></div>
+    <div class="cart-summary">
+      <h2>Total: <span id="total-price">Rp 0</span></h2>
+    </div>
+    <button id="checkout-btn">Beli</button>
+  </div>
+
+  
+
+  
+
+  <script src="js/cart.js"></script>
+</body>
+</html>
+

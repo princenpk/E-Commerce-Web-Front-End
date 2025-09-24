@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profile</title>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/add-item.css">
+  <link rel="stylesheet" href="css/profile.css">
+</head>
+<body>
+  <div class="header">
+    <a>
+    <div class="logo"><img src="images/J.png" width="45" height="45"></a>  </div>
+    <input type="text" id="chatbox" placeholder="Temukan Hewan Ternak, dan lainnya ..."  >
+    <button><i class="fas fa-search"></i></button>
+    <button class="profile" onclick="goToProfile()"><i class="fas fa-user"></i></button>
+    <button class="cart" onclick="goToCart()"><i class="fas fa-shopping-cart"></i></button>
+    
+  </div>
+
+    <div class="profile-container">
+      <div class="profile-info">
+        <img src="https://placehold.co/100x100" alt="Profile Picture" class="profile-pic">
+        <h2>Nama: John Doe</h2>
+        <p>Alamat: Jl. Contoh No.123, Jakarta</p>
+        <p>Nomor Telepon: 08123456789</p>
+      </div>
+    
+      <div class="content-row">
+        <!-- Kolom Kiri -->
+        <div class="purchase-history">
+          <h3>Riwayat Pembelian:</h3>
+          <div id="purchase-history"></div>
+        </div>
+        
+        <!-- Kolom Kanan -->
+        <div class="add-item-container">
+          <form id="add-item-form">
+            <div class="form-group">
+              <h2>Tambah item jualan</h2>
+              <label for="item-name">Nama Item:</label>
+              <input type="text" id="item-name" placeholder="Masukkan nama item" required>
+            </div>
+            <div class="form-group">
+              <label for="item-price">Harga Item (Rp):</label>
+              <input type="number" id="item-price" placeholder="Masukkan harga item" required>
+            </div>
+            <div class="form-group">
+              <label for="item-location">Alamat:</label>
+              <input type="text" id="item-location" placeholder="Masukkan alamat" required>
+            </div>
+            <button type="submit" id="save-item-btn">Simpan Item</button>
+          </form>
+        </div>
+      </div>
+    </div>    
+
+  <script src="js/add-item.js"></script>
+  <script src="js/profile.js"></script>
+</body>
+</html>
+
+
+

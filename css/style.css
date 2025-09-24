@@ -1,0 +1,102 @@
+body {
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f5f5f5;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    padding: 10px 20px;
+    background-color: #fff;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.header .logo {
+    font-size: 24px;
+    font-weight: 700;
+    color: #00aaff;
+}
+
+.header input {
+    flex: 1;
+    margin: 0 20px;
+    padding: 10px;
+    border: 1px solid #e0e0e0;
+    border-radius: 4px;
+}
+
+.header button {
+    background-color: #00aaff;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.header .login {
+    margin-left: 20px;
+    background-color: #fff;
+    color: #00aaff;
+    border: 1px solid #00aaff;
+}
+
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 20px;
+}
+
+.card, .ad-card {
+    background-color: #fff;
+    border: 1px solid #e0e0e0;
+    border-radius: 4px;
+    margin: 10px;
+    width: calc(33.333% - 20px);
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    overflow: hidden;
+}
+
+.card img {
+    width: 100%;
+    height: auto;
+}
+
+.card .content, .ad-card div {
+    padding: 10px;
+}
+
+.card .content h3, .ad-card h3 {
+    margin: 0;
+    font-size: 18px;
+    color: #333;
+}
+
+.card .content .price, .ad-card p {
+    margin: 5px 0;
+    color: #666;
+}
+
+.card .content .installment {
+    color: #00aaff;
+    font-size: 14px;
+}
+
+.card .content .location, .card .content .date {
+    color: #999;
+    font-size: 12px;
+}
+
+@media (max-width: 768px) {
+    .card, .ad-card {
+        width: calc(50% - 20px);
+    }
+}
+
+@media (max-width: 480px) {
+    .card, .ad-card {
+        width: 100%;
+    }
+}

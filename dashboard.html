@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JP Listings</title>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/dashboard.css">
+  <a href="#" class="content" onclick="goToCategory()"></a>
+
+</head>
+
+<div class="header">
+  <div class="logo"><img src="images/J.png" width="45" height="45">  </div>
+  <input type="text" id="chatbox" placeholder="Temukan Hewan Ternak, dan lainnya ..."  >
+  <button><i class="fas fa-search"></i></button>
+  <button class="profile" onclick="goToProfile()"><i class="fas fa-user"></i></button>
+  <button class="cart" onclick="goToCart()"><i class="fas fa-shopping-cart"></i></button>
+  
+</div>
+
+  <div class="container">
+    <!-- Item 1 -->
+    
+    
+    <div class="card">
+        <img src="https://placehold.co/200x200?text=Sapi+Limousin" alt="Sapi Limousin">
+      <div class="content">
+        <h3 >Rp 25.000.000 <h3>
+        <p>Sapi Limousin Jantan Umur 2 Tahun</p>
+        <p class="location">DUREN SAWIT, JAKARTA TIMUR</p>
+      </div>
+      <button class="add-to-cart" onclick="addToCart('Sapi Limousin', 25000000, 'DUREN SAWIT, JAKARTA TIMUR')">+</button>
+    </div>
+
+    
+
+    
+    <div class="card">
+      <img src="https://placehold.co/200x200?text=Kambing+Etawa" alt="Kambing Etawa">
+      <div class="content">
+        <h3>Rp 1.500.000</h3>
+        <p>Kambing Etawa Jantan Umur 1 Tahun</p>
+        <p class="location">PASAR MINGGU, JAKARTA SELATAN</p>
+      </div>
+      <button class="add-to-cart" onclick="addToCart('Kambing Etawa', 1500000, 'PASAR MINGGU, JAKARTA SELATAN')">+</button>
+    </div>
+
+    
+    <div class="card">
+      <img src="https://placehold.co/200x200?text=Ayam+Cemani" alt="Ayam Cemani">
+      <div class="content">
+        <h3>Rp 500.000</h3>
+        <p>Ayam Cemani Indukan Betina</p>
+        <p class="location">DEPOK, JAWA BARAT</p>
+      </div>
+      <button class="add-to-cart" onclick="addToCart('Ayam Cemani', 500000, 'DEPOK, JAWA BARAT')">+</button>
+    </div> 
+
+   <div id="item-list"></div>
+
+  </div>
+
+  
+  
+  
+
+  <script src="js/dashboard.js"></script>
+</body>
+</html>

@@ -1,0 +1,172 @@
+/* Reset dan styling dasar */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #f5f5f5;
+  }
+  
+  /* Header */
+  .header {
+    background-color: #fff;
+    padding: 10px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #ddd;
+  }
+  
+  .header .logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #007bff;
+  }
+  
+  .header input {
+    width: 100%;
+    padding: 10px;
+    border-radius: 4px;
+    border: 1px solid #ddd;
+  }
+  
+  .header button {
+    padding: 10px;
+    background-color: #007bff;
+    color: #fff;
+    border-radius: 4px;
+    border: none;
+    margin-left: 10px;
+    cursor: pointer;
+  }
+  
+  .header .login {
+    background-color: transparent;
+    color: #007bff;
+  }
+  
+  /* Container Layout */
+  .container {
+    display: flex;
+    padding: 20px;
+  }
+  
+  .left-column {
+    flex: 2;
+    margin-right: 20px;
+  }
+  
+  .right-column {
+    flex: 1;
+  }
+  
+  .image-gallery img {
+    width: 100%;
+    border-radius: 4px;
+  }
+  
+  .navigation i {
+    background-color: rgba(0, 0, 0, 0.5);
+    color: #fff;
+    padding: 10px;
+    border-radius: 50%;
+    cursor: pointer;
+  }
+  
+  .thumbnails {
+    display: flex;
+    margin-top: 10px;
+  }
+  
+  .thumbnails img {
+    width: 60px;
+    height: 60px;
+    margin-right: 10px;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+  
+  .thumbnails img.active {
+    border: 2px solid #007bff;
+  }
+  
+  /* Detail Product */
+  .details {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 4px;
+  }
+  
+  .details h1 {
+    margin: 0;
+    font-size: 24px;
+    color: #333;
+  }
+  
+  .details p {
+    margin: 10px 0;
+    color: #666;
+  }
+  
+  .details .share {
+    display: flex;
+    align-items: center;
+    margin-top: 10px;
+  }
+  
+  .details .share i {
+    margin-right: 10px;
+    cursor: pointer;
+  }
+  
+  /* Seller Info */
+  .seller-info {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 4px;
+    margin-top: 20px;
+  }
+  
+  .seller-info img {
+    width: 100%;
+    border-radius: 4px;
+  }
+  
+  .seller-info .contact {
+    display: flex;
+    align-items: center;
+    margin-top: 10px;
+  }
+  
+  .seller-info .contact button {
+    flex-grow: 1;
+    padding: 10px;
+    border: none;
+    background-color: #007bff;
+    color: #fff;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+  
+  .seller-info .contact a {
+    margin-left: 10px;
+    text-decoration: none;
+    color: #007bff;
+  }
+  
+  /* Location Info */
+  .location {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 4px;
+    margin-top: 20px;
+  }
+  
+  .location img {
+    width: 100%;
+    border-radius: 4px;
+  }
+  

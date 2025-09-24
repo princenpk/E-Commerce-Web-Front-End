@@ -1,0 +1,151 @@
+body {
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f5f5f5;
+  }
+  
+  .header {
+    display: flex;
+    align-items: center;
+    padding: 10px 20px;
+    background-color: #b3cde0;
+    border-bottom: 1px solid #e0e0e0;
+}
+.header .logo {
+    margin-left: 50px;
+    font-size: 24px;
+    font-weight: 700;
+    color: #00aaff;
+    cursor: pointer;
+}
+.header input {
+    flex: 1;
+    margin: 0 20px;
+    padding: 10px;
+    border: 1px solid #e0e0e0;
+    border-radius: 4px;
+    width: 10%;
+    
+}
+.header button {
+    background-color: #00aaff;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-right: 10px;
+}
+.header .login {
+    margin-left: 20px;
+    background-color: #fff;
+    color: #00aaff;
+    border: 1px solid #00aaff;
+   
+}
+  
+  .cart-container {
+    max-width: 800px;
+    margin: 20px auto;
+  
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  }
+  
+  .cart-container h1 {
+    text-align: center;
+    margin-bottom: 20px;
+  }
+  
+  #cart-items {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .cart-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+  }
+  
+  .cart-item h3 {
+    margin: 0;
+  }
+  
+  .cart-item .item-price {
+    font-weight: bold;
+    color: #007bff;
+  }
+  
+  .cart-summary {
+    text-align: right;
+    margin-top: 20px;
+    font-size: 18px;
+    font-weight: bold;
+  }
+  
+  .cart-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    background-color: #f9f9f9;
+  }
+  
+  .remove-btn {
+    padding: 5px 10px;
+    background-color: #ff4d4d;
+    color: #fff;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+  }
+  
+  .remove-btn:hover {
+    background-color: #ff1a1a;
+  }
+  /* Menghilangkan garis bawah pada elemen yang bisa di klik */
+
+/* Menghilangkan garis bawah dan warna biru pada elemen yang bisa di klik */
+a {
+    text-decoration: none;
+    color: unset; /* Menghapus warna yang ditentukan secara default */
+}
+
+/* Tombol Beli */
+#checkout-btn {
+    background-color: #28a745; /* Warna latar belakang hijau */
+    color: #fff; /* Warna teks putih */
+    padding: 10px 20px; /* Padding atas/bawah, kiri/kanan */
+    border: none; /* Hapus garis tepi */
+    border-radius: 5px; /* Rounding pada sudut */
+    font-size: 16px; /* Ukuran font */
+    font-weight: bold; /* Berat font */
+    cursor: pointer; /* Menunjukkan elemen bisa diklik */
+    transition: background-color 0.3s; /* Transisi warna */
+  }
+  
+  #checkout-btn:hover {
+    background-color: #218838; /* Warna latar belakang hijau lebih gelap pada hover */
+  }
+  
+  #checkout-btn:active {
+    background-color: #1e7e34; /* Warna latar belakang hijau sangat gelap saat ditekan */
+  }
+  
+  #chatbox {
+    margin-left: 200px;
+    max-width: 850px !important;
+    background-color: lightyellow;
+    color: #A9ACAD
+    
+  }
